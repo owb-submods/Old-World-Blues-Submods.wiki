@@ -53,3 +53,18 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1571689770
 
 ## Blue Rose Society
 
+Blue Rose Rework
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2680630565
+
+## Ceasar's Legion
+
+OWB Debug Centurion General
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2788582805
+
+## Cowboy Country
+
+OWB - Arizona Reborn
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2813195555
