@@ -1,4 +1,4 @@
-Welcome to the Old-World-Blues-Submods wiki!
+Welcome to the Old World Blues Submods wiki!
 
 [Home](https://github.com/owb-submods/Old-World-Blues-Submods/wiki)
 
