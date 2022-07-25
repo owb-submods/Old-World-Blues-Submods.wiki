@@ -26,3 +26,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2795482135
 OWB - Cheat Mods Combined
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=1463549807
+
+Old World Blues Continuous Focuses Redux
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2789667513
