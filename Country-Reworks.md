@@ -73,6 +73,13 @@ Maxson Chapter - Colorado Expedition
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2655859579
 
+## Minors
+
+OWB: Reworked Generic Tree's
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2786131089
+
+
 ## Mojave Territories
 
 OWB - Mojave Territories Unlocked Templates
