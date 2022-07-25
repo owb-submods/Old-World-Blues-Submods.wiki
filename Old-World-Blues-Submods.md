@@ -35,4 +35,16 @@ OWB-Vault Tec Renaissance
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2823549623
 
+## Other Nations
 
+OWB - Cuba
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2635526933
+
+OWB - Deathclaw+++
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=1405128722
+
+OWB Expanded
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=1571689770
