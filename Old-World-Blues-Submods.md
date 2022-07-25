@@ -51,3 +51,5 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1571689770
 
 # Country Reworks
 
+## Blue Rose Society
+
