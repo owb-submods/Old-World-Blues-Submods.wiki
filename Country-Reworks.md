@@ -53,6 +53,18 @@ OWB: Fort Summers Rises
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2311607998
 
+## Iron Alliance
+
+OWB Iron Alliance/Lonetree Restored Decisions
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2786278481
+
+## Lonetree
+
+OWB Iron Alliance/Lonetree Restored Decisions
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2786278481
+
 ## Lost Hills
 
 Old World Blues: Lost Hills Bunker Rebalanced
