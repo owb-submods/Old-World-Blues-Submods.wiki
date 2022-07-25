@@ -1,7 +1,7 @@
 
 # New Nations
 
-### Enclave Nations
+## Enclave Nations
 
 OWB - Auld Lang Syne
 
@@ -14,3 +14,25 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2829140846
 OWB From the Ashes
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2815447971
+
+OWB The Awakening
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2818817980
+
+## Brotherhood Nations
+
+OWB - Rio Chapter Reborn
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2805826324
+
+OWB - The Exile
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2447844805
+
+## Vault Nations
+
+OWB-Vault Tec Renaissance
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2823549623
+
+
