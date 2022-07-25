@@ -1,3 +1,7 @@
+Steam Collection Link:
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2840076699
+
 ## Equipment
 
 OWB - Naval   Upgrades
