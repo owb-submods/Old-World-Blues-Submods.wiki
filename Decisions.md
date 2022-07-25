@@ -30,3 +30,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1463549807
 Old World Blues Continuous Focuses Redux
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2789667513
+
+EU4 style ideas for Old World Blues
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2357448460
