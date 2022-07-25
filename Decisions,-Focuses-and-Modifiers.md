@@ -48,3 +48,17 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2489480675
 OWB - Autocoring
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2800117072
+
+## Modifiers
+
+OWB - Buff Any   Nation
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=1631092048
+
+OWB Expanded Minor Ideas
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2411274157
+
+
+
+
