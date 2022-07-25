@@ -1,3 +1,4 @@
+## Decisions
 
 OWB Better Decisions	
 
@@ -23,15 +24,23 @@ OWB - Cap Decisions +
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2795482135
 
-Old World Blues Continuous Focuses Redux
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=2789667513
 
 EU4 style ideas for Old World Blues
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2357448460
 
+## Focuses
+
 Old World Blues Continuous Focuses Redux
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2789667513
+
+2x Faster National Focus (Updated)
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2584689978
+
+Faster Focus Tree (Halved) - Old World Blues Submod
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2489480675
+
 
