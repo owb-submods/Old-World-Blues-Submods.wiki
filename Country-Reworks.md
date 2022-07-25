@@ -1,3 +1,6 @@
+Steam Collection Link:
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2840074181
 
 ## Blue Rose Society
 
