@@ -1,3 +1,7 @@
+Steam Collection Link:
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2840077920
+
 ## Generals
 
 Unit Leader Expansion
