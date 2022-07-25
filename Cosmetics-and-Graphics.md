@@ -1,3 +1,7 @@
+Steam Collection Link:
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2840072468
+
 ## Cosmetics
 
 Jozef's OWB Caesar's Legion Veterancy Icons
