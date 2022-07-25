@@ -43,4 +43,8 @@ Faster Focus Tree (Halved) - Old World Blues Submod
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2489480675
 
+## Coring
 
+OWB - Autocoring
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2800117072
